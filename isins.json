@@ -1,0 +1,14 @@
+{
+  "etfs": [
+    {
+      "isin": "IE00B1YZSC51",
+      "name": "Vanguard FTSE All-World UCITS ETF",
+      "description": "Global equity ETF tracking developed and emerging markets"
+    },
+    {
+      "isin": "IE00BYZK4552",
+      "name": "ISHARES AUTOMATION & ROBOTICS UCITS ETF USD",
+      "description": "Global equity ETF tracking developed markets"
+    }    
+  ]
+}

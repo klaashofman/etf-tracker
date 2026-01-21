@@ -1,0 +1,24 @@
+[package]
+name = "etf-tracker"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# Async runtime for handling asynchronous operations
+tokio = { version = "1.35", features = ["full"] }
+
+# HTTP client for making API requests to Yahoo Finance
+reqwest = { version = "0.11", features = ["json"] }
+
+# Serialization/deserialization framework for JSON handling
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+# Error handling
+anyhow = "1.0"
+
+# Date and time handling
+chrono = "0.4"
+
+# Pretty printing for terminal output
+colored = "2.1"
